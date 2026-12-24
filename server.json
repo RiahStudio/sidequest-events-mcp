@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.riahstudio.events/sidequest",
+  "title": "SideQuest World Events",
+  "description": "Live public events in 5,800+ cities — free search, For You ranking, live verify & agent Huddles.",
+  "version": "1.0.0",
+  "websiteUrl": "https://events.riahstudio.com/agents",
+  "icons": [
+    {
+      "src": "https://events.riahstudio.com/brand/app-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    },
+    {
+      "src": "https://events.riahstudio.com/brand/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://events.riahstudio.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional API key from https://events.riahstudio.com/agents. Free everyday search and 25 smart checks/day work with no key.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
