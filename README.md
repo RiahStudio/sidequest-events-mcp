@@ -1,6 +1,7 @@
 # SideQuest World Events MCP Server
 
 [![SideQuest World Events MCP connector](https://glama.ai/mcp/connectors/com.riahstudio.events/sidequest/badges/score.svg)](https://glama.ai/mcp/connectors/com.riahstudio.events/sidequest)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SideQuest%20World%20Events&connectorUrl=https%3A%2F%2Fevents.riahstudio.com%2Fmcp)
 
 **Remote Streamable HTTP MCP server & REST API for upcoming public events across 5,800+ cities worldwide — refreshed hourly.**
 
