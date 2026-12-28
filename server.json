@@ -3,8 +3,13 @@
   "name": "com.riahstudio.events/sidequest",
   "title": "SideQuest World Events",
   "description": "Live public events in 5,800+ cities — free search, For You ranking, live verify & agent Huddles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://events.riahstudio.com/agents",
+  "repository": {
+    "url": "https://github.com/RiahStudio/sidequest-events-mcp",
+    "source": "github",
+    "id": "1509392960"
+  },
   "icons": [
     {
       "src": "https://events.riahstudio.com/brand/app-icon.png",
