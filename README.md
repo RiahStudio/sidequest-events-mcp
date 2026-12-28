@@ -58,6 +58,14 @@ Everyday search and 25 smart checks/day work with **no key**. For higher rate li
 }
 ```
 
+### Install as an agent skill
+
+```sh
+npx skills add RiahStudio/sidequest-events-mcp --skill sidequest-events
+```
+
+Installs [`skills/sidequest-events/SKILL.md`](skills/sidequest-events/SKILL.md) so Claude Code, Codex, Cursor, Windsurf, and other `skills.sh`-compatible agents know how to query SideQuest via either MCP or the zero-signup REST API.
+
 ---
 
 ## Available MCP Tools (9)
